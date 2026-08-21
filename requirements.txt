@@ -1,7 +1,18 @@
+
+streamlit
+
+# LangChain
 langchain
 langchain-community
-langchain-openai
-langchain-chroma
+langchain-text-splitters
+langchain-ollama
+langchain-qdrant
+
+# PDF
 pypdf
+
+# Vector database
+qdrant-client
+
+# Environment variables
 python-dotenv
-streamlit  
